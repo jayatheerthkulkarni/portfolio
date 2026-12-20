@@ -9,6 +9,12 @@
 
 	const blogs = [
 		{
+			title: "The wiring between the CPU and the RAM",
+			desc: "Address, data, and control buses; DIMM ranks, chips, and banks; row activations and 64-byte cache-line bursts. What actually happens on the physical wires between the CPU and RAM.",
+			link: "#/blogs/systems/the-wiring-between-the-cpu-and-the-ram",
+			category: "Systems and Architecture",
+		},
+		{
 			title: "GSoC conclusion: Week 12",
 			desc: "Teaching `git repo info` New Tricks: A Debugging Diary",
 			link: "#/blogs/gsoc/conclusion",
@@ -102,13 +108,13 @@
 			title: "The Weird Paths",
 			desc: "From the recursive nightmares of symlinks to the hidden plumbing of virtual filesystems, paths aren't just strings, they're a lie your OS tells you to keep you sane. A journey through the dark corners of the VFS.",
 			link: "#/blogs/systems/the-weird-paths",
-			category: "Systems",
+			category: "Systems and Architecture",
 		},
 		{
 			title: "The Terminal is a Lie: PTYs and the Ghosts of 1970s Hardware",
 			desc: "You think you're typing into a modern app, but your shell is actively pretending to be a physical 1970s teletype machine. The mind-bending architecture of /dev/pts and standard input.",
 			link: "#/blogs/systems/the-terminal-is-a-lie",
-			category: "Systems",
+			category: "Systems and Architecture",
 		},
 		{
 			title: "Big O Notation Lied to You: Why O(N) in Rust Destroys O(1) HashMaps",
@@ -132,7 +138,7 @@
 			title: "Time is an Illusion: Why Timestamps Are Ruining Your Distributed System",
 			desc: "If your microservices rely on wall-clock time or NTP to order events, you are sitting on a ticking time bomb. Understanding Lamport clocks, Vector clocks, and why the concept of 'now' doesn't exist.",
 			link: "#/blogs/architecture/illusion-of-time",
-			category: "Architecture",
+			category: "Systems and Architecture",
 		},
 	];
 

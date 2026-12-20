@@ -145,7 +145,7 @@
 			<div class="status-card">
 				<div class="status-header">
 					<span class="status-title-icon">❈</span>
-					<h3>Live Status</h3>
+					<h3>Status</h3>
 					<span class="status-year">SUMMER 2026</span>
 				</div>
 				<div class="status-timeline">
@@ -169,8 +169,8 @@
 						<span class="status-icon">✓</span>
 						<span class="status-label">Second Half (ongoing)</span>
 					</div>
-					<div class="status-item active">
-						<span class="status-icon">○</span>
+					<div class="status-item done">
+						<span class="status-icon">✓</span>
 						<span class="status-label">Final Evaluation</span>
 					</div>
 				</div>
@@ -293,13 +293,13 @@
 		<section class="what-building-section">
 			<div class="section-header">
 				<span class="eyebrow">Architecture</span>
-				<h2>What I'm Building</h2>
+				<h2>What was done</h2>
 			</div>
 
 			<div class="animated-flow-wrapper">
 				<div class="flow-node">
 					<span class="node-icon">❈</span>
-					<span class="node-title">git repo</span>
+					<span class="node-title">git rev-parse</span>
 				</div>
 				<div class="flow-line"></div>
 				<div class="flow-node">
@@ -311,16 +311,7 @@
 					<span class="node-icon">❈</span>
 					<span class="node-title">path.*</span>
 				</div>
-				<div class="flow-line"></div>
-				<div class="flow-node">
-					<span class="node-icon">❈</span>
-					<span class="node-title">unicode & histogram</span>
-				</div>
-				<div class="flow-line"></div>
-				<div class="flow-node highlight">
-					<span class="node-icon">✦</span>
-					<span class="node-title">better tooling</span>
-				</div>
+
 			</div>
 		</section>
 

@@ -3,15 +3,18 @@
 	import Footer from "../Footer.svelte";
 	import { onMount } from "svelte";
 	import { gsap } from "gsap";
+	import {
+		getOrderedGalleryImages,
+		getCleanFilename,
+		getImageCredit
+	} from "../../lib/gallery.js";
 
 	const galleryFiles = import.meta.glob(
 		"/public/gallery/**/*.{png,jpg,jpeg,webp,svg,gif,PNG,JPG,JPEG,WEBP,SVG,GIF}",
 		{ eager: true, query: "?url", import: "default" }
 	);
 
-	const galleryImages = Object.keys(galleryFiles).map((path) =>
-		path.replace(/^\/public/, "").replace(/\?url$/, "")
-	);
+	const galleryImages = getOrderedGalleryImages(galleryFiles);
 
 	let activeImage = null;
 
@@ -21,25 +24,6 @@
 
 	function closeLightbox() {
 		activeImage = null;
-	}
-
-	function getCleanFilename(path) {
-		const parts = path.split('/');
-		const filenameWithExt = parts[parts.length - 1];
-		const filename = filenameWithExt.split('.')[0];
-		return filename
-			.replace(/[-_]/g, ' ')
-			.replace(/\b\w/g, (char) => char.toUpperCase());
-	}
-
-	function getImageCredit(path) {
-		const parts = path.split('/');
-		const galleryIndex = parts.indexOf("gallery");
-		if (galleryIndex !== -1 && parts.length > galleryIndex + 2) {
-			const folderName = parts[galleryIndex + 1];
-			return folderName.charAt(0).toUpperCase() + folderName.slice(1);
-		}
-		return null;
 	}
 
 	let pageContainer;

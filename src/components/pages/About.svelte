@@ -3,6 +3,11 @@
 	import Footer from "../Footer.svelte";
 	import { onMount } from "svelte";
 	import { gsap } from "gsap";
+	import {
+		getOrderedGalleryImages,
+		getCleanFilename,
+		getImageCredit
+	} from "../../lib/gallery.js";
 
 
 	let useImagePlaceholder = $state(false);
@@ -17,9 +22,7 @@
 		{ eager: true, query: "?url", import: "default" }
 	);
 
-	const galleryImages = Object.keys(galleryFiles).map((path) =>
-		path.replace(/^\/public/, "").replace(/\?url$/, "")
-	);
+	const galleryImages = getOrderedGalleryImages(galleryFiles);
 
 	let activeImage = $state(null);
 
@@ -46,32 +49,32 @@
 
 	let songs = $state([
 		{
-			youtubeUrl: "https://www.youtube.com/watch?v=n-Jl71LY5tc",
+			youtubeUrl: "https://youtu.be/_6Czz_UYSwU?si=vTt-Jh2mw_DJ3_Ue",
 			title: "Loading...",
 			artist: "Loading..."
 		},
 		{
-			youtubeUrl: "https://youtu.be/-U4VnWX1ZD4?si=ogCGxJF_LndLo79N",
+			youtubeUrl: "https://youtu.be/Qq3UwQS1R2A?si=3_roM8klEmxD1AjS",
 			title: "Loading...",
 			artist: "Loading..."
 		},
 		{
-			youtubeUrl: "https://www.youtube.com/watch?v=43OxI27c5as",
+			youtubeUrl: "https://youtu.be/D74-4dN5Iag?si=3vCpdBuedU1wkDj-",
 			title: "Loading...",
 			artist: "Loading..."
 		},
 		{
-			youtubeUrl: "https://youtu.be/UXO6E3-7ONs?si=xwWgc7X1I8wvj9it",
+			youtubeUrl: "https://youtu.be/Lxi9UtTnlxk?si=d6HaakJwxLjfyqFD",
 			title: "Loading...",
 			artist: "Loading..."
 		},
 		{
-			youtubeUrl: "https://youtu.be/c1GxjzHm5us?si=sFcZriMthdpsFXXl",
+			youtubeUrl: "https://youtu.be/SWlwAG80X7o?si=_n1Oii-h-k5JWrzH",
 			title: "Loading...",
 			artist: "Loading..."
 		},
 		{
-			youtubeUrl: "https://www.youtube.com/watch?v=_9bw_VtMUGA",
+			youtubeUrl: "https://youtu.be/Oith_w4KmSs?si=Cne1k70KWQ2EN0yQ",
 			title: "Loading...",
 			artist: "Loading..."
 		}
@@ -97,26 +100,6 @@
 		return "";
 	}
 
-
-	function getCleanFilename(path) {
-		const parts = path.split('/');
-		const filenameWithExt = parts[parts.length - 1];
-		const filename = filenameWithExt.split('.')[0];
-
-		return filename
-			.replace(/[-_]/g, ' ')
-			.replace(/\b\w/g, (char) => char.toUpperCase());
-	}
-
-	function getImageCredit(path) {
-		const parts = path.split('/');
-		const galleryIndex = parts.indexOf("gallery");
-		if (galleryIndex !== -1 && parts.length > galleryIndex + 2) {
-			const folderName = parts[galleryIndex + 1];
-			return folderName.charAt(0).toUpperCase() + folderName.slice(1);
-		}
-		return null;
-	}
 
 	function getYoutubeVideoId(url) {
 		if (!url) return null;

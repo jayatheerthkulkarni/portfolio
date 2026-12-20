@@ -43,7 +43,7 @@
 		<article class="blog-post-container">
 			<header class="post-header">
 				<div class="post-meta">
-					<span class="category-badge">Systems</span>
+					<span class="category-badge">Systems and Architecture</span>
 					<span class="date">April 2026</span>
 				</div>
 				<h1 class="post-title">The Weird Paths: Dirent, Win32, and the Illusion of Folders</h1>

@@ -32,6 +32,7 @@
 	import UnmaskingGoroutines from "./components/pages/blogs/UnmaskingGoroutines.svelte";
 	import IllusionOfTime from "./components/pages/blogs/IllusionOfTime.svelte";
 	import AncientIndianUI from "./components/pages/blogs/AncientIndianUI.svelte";
+	import CpuRamWiring from "./components/pages/blogs/CpuRamWiring.svelte";
 	import NotFound from "./components/pages/NotFound.svelte";
 
 	let routeKey = $state(0);
@@ -83,6 +84,7 @@
 		{ path: "/blogs/go/unmasking-goroutines", component: UnmaskingGoroutines },
 		{ path: "/blogs/architecture/illusion-of-time", component: IllusionOfTime },
 		{ path: "/blogs/ui/ancient-indian-ui", component: AncientIndianUI },
+		{ path: "/blogs/systems/the-wiring-between-the-cpu-and-the-ram", component: CpuRamWiring },
 	];
 
 	const statuses = {

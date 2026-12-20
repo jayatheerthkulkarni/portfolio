@@ -43,7 +43,7 @@
 		<article class="blog-post-container">
 			<header class="post-header">
 				<div class="post-meta">
-					<span class="category-badge">Architecture</span>
+					<span class="category-badge">Systems and Architecture</span>
 					<span class="date">March 2026</span>
 				</div>
 				<h1 class="post-title">Time is an Illusion: Why Timestamps Are Ruining Your Distributed System</h1>

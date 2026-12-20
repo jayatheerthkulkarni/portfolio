@@ -48,10 +48,10 @@
 
 	const articles = [
 		{
-			title: "GSoC mid term evaluation",
-			date: "July 2026",
-			readingTime: "1 min read",
-			link: "#/blogs/gsoc/week-6",
+			title: "The wiring between the CPU and the RAM",
+			date: "December 2026",
+			readingTime: "6 min read",
+			link: "#/blogs/systems/the-wiring-between-the-cpu-and-the-ram",
 		},
 		{
 			title: "Ancient Indian design",
@@ -162,14 +162,7 @@
 				<h2>Currently Doing</h2>
 				<div class="now-content">
 					<p>
-						Building <a
-							href="#/gink"
-							class="inline-link"
-							>Gink</a
-						>, studying for the GRE, and
-						spending a lot of time solving
-						algorithmic challenges on
-						CodeChef.
+						Studying ARM Cortex - M, and learning more about wireless protocols.
 					</p>
 				</div>
 			</div>
@@ -177,9 +170,7 @@
 			<div class="writing-section">
 				<h2>Featured Writing</h2>
 				<p class="writing-intro">
-					I feature one blog each month detailing
-					deep architecture dives, low-level
-					system quirks, and design methodologies.
+					Some good blogs I wrote:
 				</p>
 				<div class="writing-list">
 					{#each articles as article}

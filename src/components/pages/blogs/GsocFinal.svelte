@@ -65,7 +65,7 @@
 		},
 		{
 			series: "[GSoC PATCH v4] add more path keys to git repo info",
-			status: "Submitted to Mailing List",
+			status: "Merged",
 			patches: [
 				{
 					id: "v4 1/7",
@@ -101,22 +101,6 @@
 					id: "v4 7/7",
 					name: "repo: remove unused setup.h include",
 					msgId: "m8d9200ccc8d065bda971c8e3e0cd330cc8c0a76e"
-				}
-			]
-		},
-		{
-			series: "[GSoC Patch 0/2] add unicode support to git repo structure",
-			status: "Submitted to Mailing List",
-			patches: [
-				{
-					id: "v1 1/2",
-					name: "gettext: fall back to env-derived charset when unset",
-					msgId: "m67144957c637224b91855e1b0d5f8fe2c61ab745"
-				},
-				{
-					id: "v1 2/2",
-					name: "repo: add Unicode support for repo structure output",
-					msgId: "m0548b42612997879d5a8393a637063f1bc5e0198"
 				}
 			]
 		}
